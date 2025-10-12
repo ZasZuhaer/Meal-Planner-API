@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|d:\\asp.net\\fitnessmealplanner\\src\\api\\controllers\\bmrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|solutionrelative:controllers\\bmrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|d:\\asp.net\\fitnessmealplanner\\src\\api\\controllers\\bmicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|solutionrelative:controllers\\bmicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|d:\\asp.net\\fitnessmealplanner\\src\\api\\controllers\\mealcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|solutionrelative:controllers\\mealcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|d:\\asp.net\\fitnessmealplanner\\src\\api\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|solutionrelative:controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE725058-75B2-4FF0-8531-6669F3ED96C1}|..\\DLL\\DAL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\dll\\repos\\foodrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE725058-75B2-4FF0-8531-6669F3ED96C1}|..\\DLL\\DAL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\dll\\repos\\mealrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE725058-75B2-4FF0-8531-6669F3ED96C1}|..\\DLL\\DAL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\dll\\repos\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05B8FD83-C026-4505-BDDD-C122039C850C}|..\\BLL\\BLL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\bll\\services\\mealservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE725058-75B2-4FF0-8531-6669F3ED96C1}|..\\DLL\\DAL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\dll\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05B8FD83-C026-4505-BDDD-C122039C850C}|..\\BLL\\BLL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\bll\\services\\foodservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05B8FD83-C026-4505-BDDD-C122039C850C}|..\\BLL\\BLL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\bll\\dtos\\fooddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05B8FD83-C026-4505-BDDD-C122039C850C}|..\\BLL\\BLL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\bll\\services\\bmrbmiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE725058-75B2-4FF0-8531-6669F3ED96C1}|..\\DLL\\DAL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\dll\\ef\\fmpcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE725058-75B2-4FF0-8531-6669F3ED96C1}|..\\DLL\\DAL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\dll\\ef\\tables\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE725058-75B2-4FF0-8531-6669F3ED96C1}|..\\DLL\\DAL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\dll\\ef\\tables\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05B8FD83-C026-4505-BDDD-C122039C850C}|..\\BLL\\BLL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\bll\\services\\bmiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|d:\\asp.net\\fitnessmealplanner\\src\\api\\models\\bmidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|solutionrelative:models\\bmidto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|d:\\asp.net\\fitnessmealplanner\\src\\api\\models\\bmrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|solutionrelative:models\\bmrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|d:\\asp.net\\fitnessmealplanner\\src\\api\\models\\mealwriterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718F420-7799-4A8D-AA71-8544F69A8689}|API.csproj|solutionrelative:models\\mealwriterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05B8FD83-C026-4505-BDDD-C122039C850C}|..\\BLL\\BLL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\bll\\dtos\\mealdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05B8FD83-C026-4505-BDDD-C122039C850C}|..\\BLL\\BLL.csproj|d:\\asp.net\\fitnessmealplanner\\src\\bll\\services\\bmrservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BmrBmiService.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\BmrBmiService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\BmrBmiService.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\BmrBmiService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\BmrBmiService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:10:50.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BMIDTO.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Models\\BMIDTO.cs",
+              "RelativeDocumentMoniker": "Models\\BMIDTO.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Models\\BMIDTO.cs",
+              "RelativeToolTip": "Models\\BMIDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T18:20:35.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BMIController.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Controllers\\BMIController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BMIController.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Controllers\\BMIController.cs",
+              "RelativeToolTip": "Controllers\\BMIController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T18:20:17.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BMIService.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\BMIService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\BMIService.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\BMIService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\BMIService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T18:19:56.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BMRController.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Controllers\\BMRController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BMRController.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Controllers\\BMRController.cs",
+              "RelativeToolTip": "Controllers\\BMRController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T17:44:07.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BMRService.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\BMRService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\BMRService.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\BMRService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\BMRService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T17:24:30.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BMRDTO.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Models\\BMRDTO.cs",
+              "RelativeDocumentMoniker": "Models\\BMRDTO.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Models\\BMRDTO.cs",
+              "RelativeToolTip": "Models\\BMRDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T17:23:50.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MealDTO.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\DTOs\\MealDTO.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\DTOs\\MealDTO.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\DTOs\\MealDTO.cs",
+              "RelativeToolTip": "..\\BLL\\DTOs\\MealDTO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAMwBQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T14:03:56.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MealController.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Controllers\\MealController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MealController.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Controllers\\MealController.cs",
+              "RelativeToolTip": "Controllers\\MealController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T09:18:15.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FoodController.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Controllers\\FoodController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FoodController.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Controllers\\FoodController.cs",
+              "RelativeToolTip": "Controllers\\FoodController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAuwEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T00:23:41.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MealWriterDTO.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Models\\MealWriterDTO.cs",
+              "RelativeDocumentMoniker": "Models\\MealWriterDTO.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\API\\Models\\MealWriterDTO.cs",
+              "RelativeToolTip": "Models\\MealWriterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T08:57:15.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MealService.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\MealService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\MealService.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\MealService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\MealService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T08:46:13.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FoodDTO.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\DTOs\\FoodDTO.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\DTOs\\FoodDTO.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\DTOs\\FoodDTO.cs",
+              "RelativeToolTip": "..\\BLL\\DTOs\\FoodDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T08:28:38.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MealRepo.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\Repos\\MealRepo.cs",
+              "RelativeDocumentMoniker": "..\\DLL\\Repos\\MealRepo.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\Repos\\MealRepo.cs",
+              "RelativeToolTip": "..\\DLL\\Repos\\MealRepo.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwBkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T08:04:19.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Meal.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\EF\\Tables\\Meal.cs",
+              "RelativeDocumentMoniker": "..\\DLL\\EF\\Tables\\Meal.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\EF\\Tables\\Meal.cs",
+              "RelativeToolTip": "..\\DLL\\EF\\Tables\\Meal.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwA8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:59:21.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "..\\DLL\\DataAccessFactory.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\DataAccessFactory.cs",
+              "RelativeToolTip": "..\\DLL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T23:37:20.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FoodService.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\FoodService.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Services\\FoodService.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\BLL\\Services\\FoodService.cs",
+              "RelativeToolTip": "..\\BLL\\Services\\FoodService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowCUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:18:53.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\Repos\\IRepo.cs",
+              "RelativeDocumentMoniker": "..\\DLL\\Repos\\IRepo.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\Repos\\IRepo.cs",
+              "RelativeToolTip": "..\\DLL\\Repos\\IRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:38:20.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FoodRepo.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\Repos\\FoodRepo.cs",
+              "RelativeDocumentMoniker": "..\\DLL\\Repos\\FoodRepo.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\Repos\\FoodRepo.cs",
+              "RelativeToolTip": "..\\DLL\\Repos\\FoodRepo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:52:44.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FMPContext.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\EF\\FMPContext.cs",
+              "RelativeDocumentMoniker": "..\\DLL\\EF\\FMPContext.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\EF\\FMPContext.cs",
+              "RelativeToolTip": "..\\DLL\\EF\\FMPContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:27:27.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Food.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\EF\\Tables\\Food.cs",
+              "RelativeDocumentMoniker": "..\\DLL\\EF\\Tables\\Food.cs",
+              "ToolTip": "D:\\ASP.NET\\FitnessMealPlanner\\src\\DLL\\EF\\Tables\\Food.cs",
+              "RelativeToolTip": "..\\DLL\\EF\\Tables\\Food.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:24:12.527Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

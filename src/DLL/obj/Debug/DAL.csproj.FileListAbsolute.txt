@@ -1,0 +1,17 @@
+D:\ASP.NET\FitnessMealPlanner\src\DLL\bin\Debug\DLL.dll.config
+D:\ASP.NET\FitnessMealPlanner\src\DLL\bin\Debug\DLL.dll
+D:\ASP.NET\FitnessMealPlanner\src\DLL\bin\Debug\DLL.pdb
+D:\ASP.NET\FitnessMealPlanner\src\DLL\bin\Debug\EntityFramework.dll
+D:\ASP.NET\FitnessMealPlanner\src\DLL\bin\Debug\EntityFramework.SqlServer.dll
+D:\ASP.NET\FitnessMealPlanner\src\DLL\bin\Debug\EntityFramework.xml
+D:\ASP.NET\FitnessMealPlanner\src\DLL\bin\Debug\EntityFramework.SqlServer.xml
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DAL.csproj.Up2Date
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DLL.dll
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DLL.pdb
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DLL.Migrations.init.resources
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DAL.csproj.GenerateResource.cache
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DLL.Migrations.new_init.resources
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DLL.Migrations.AddMealEntity.resources
+D:\ASP.NET\FitnessMealPlanner\src\DLL\obj\Debug\DLL.Migrations.fix_addmeal_funcs.resources
